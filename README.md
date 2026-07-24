@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Harshad Belekar 👋
 
-<!--
-**Harshad-Belekar/Harshad-Belekar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Graduate
 
-Here are some ideas to get you started:
+💻 Python Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 Learning Data Science
+
+## Skills
+- Python
+- SQL
+- MySQL
+- HTML
+- CSS
+- Git & GitHub
+
+## Projects
+- Library Management System
+- Expense Tracker
+- House Price Prediction
+
+## Currently Learning
+- Data Science
+- Pandas
+- NumPy
+
+## Connect with me
+LinkedIn:https://www.linkedin.com/in/harshad-belekar-38676034b
