@@ -27,8 +27,9 @@
 
 ## 📂 Projects
 
-### 📚 Library Management System
-A Python-based Library Management System using Object-Oriented Programming concepts.
+👨‍💼 Employee Management System
+
+A Python-based Employee Management System designed to manage employee records, departments, salaries, and other employee-related information using Object-Oriented Programming concepts.
 
 ### 💰 Expense Tracker
 A Python application to track daily income and expenses.
