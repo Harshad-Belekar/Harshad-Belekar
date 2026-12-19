@@ -1,6 +1,6 @@
-![Harshad Belekar](./github-banner.png)
-
-
+<p align="center">
+  <img src="./github-banner-.png" width="100%" alt="Harshad Belekar">
+</p>
 
 # Hi 👋, I'm Harshad Belekar
 
