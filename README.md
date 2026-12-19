@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="./github-banner.png" width="100%" alt="Harshad Belekar">
+</p>
+
+<br/>
+
+
+
+
+
 # Hi 👋, I'm Harshad Belekar
 
 ### 🐍 Python Full Stack Developer | Django Developer | Data Analytics & Power BI | BCA Graduate
