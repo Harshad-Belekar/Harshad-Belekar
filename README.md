@@ -252,3 +252,7 @@ Business Understanding
 - GitHub: https://github.com/Harshad-Belekar
 
 ⭐ Thank you for visiting my profile!
+
+<p align="center">
+  <img src="github-banner.png" width="100%" alt="Harshad Belekar GitHub Banner">
+</p>
